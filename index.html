@@ -14,7 +14,7 @@ img{max-width:100%;display:block}
 header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
 .logo{font-family:"Baloo 2",cursive;font-size:28px;font-weight:800;line-height:1}
 .logo span{color:var(--purple)}
-nav{display:flex;gap:8px;align-items:center}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 nav a{font-size:12px;font-weight:900;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
 nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
 .menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
@@ -73,38 +73,15 @@ nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--
 .subject h4{font-family:"Baloo 2",cursive;font-size:28px;margin-top:6px;line-height:1}
 .subject p{font-size:13px;color:#555;margin-top:8px}
 .subject a{display:inline-block;margin-top:12px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:999px;font-size:12px;font-weight:900}
-.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-top:28px;flex-wrap:wrap}
-.gallery-head h2{font-family:"Baloo 2",cursive;font-size:clamp(34px,5vw,44px);line-height:1}
-.gallery-head h2 span{color:var(--purple)}
-.gallery-head p{font-size:13px;color:#777}
-.masonry{columns:3 200px;column-gap:14px;margin-top:14px}
-.masonry figure{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:8px;margin-bottom:14px;break-inside:avoid;box-shadow:3px 3px 0 var(--blue)}
-.masonry img{width:100%;border-radius:12px;object-fit:cover}
-.masonry figcaption{font-family:"Baloo 2",cursive;font-size:17px;text-align:center;margin-top:6px;color:var(--purple)}
-.center-note{background:#fff;border:2px dashed var(--purple);border-radius:18px;padding:16px;text-align:center;margin-top:4px}
-.center-note b{font-family:"Baloo 2",cursive;font-size:24px}
-.center-note p{font-size:12px;color:#777}
-.wall-wrap{margin-top:24px;background:#EFF6FF;border:2px solid var(--ink);border-radius:26px;padding:18px;position:relative}
-.wall-wrap h3{font-family:"Baloo 2",cursive;font-size:28px}
-.wall-wrap p{font-size:12px;color:#6B5B8A}
-.wall{position:relative;min-height:680px;overflow:hidden;touch-action:none;margin-top:12px;background:#fff;border:2px dashed var(--purple);border-radius:20px}
-.drag{position:absolute;width:132px;background:#fff;border:2px solid var(--ink);padding:6px;border-radius:14px;cursor:grab;box-shadow:4px 4px 0 var(--purple);z-index:2;touch-action:none;user-select:none;-webkit-user-select:none}
-.drag:active{cursor:grabbing}
-.drag img{width:100%;height:86px;object-fit:cover;border-radius:10px;pointer-events:none}
-.drag span{font-family:"Baloo 2",cursive;font-size:15px;display:block;text-align:center;pointer-events:none}
-.controls{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
-.controls button{border:2px solid var(--ink);padding:11px 16px;border-radius:999px;font-weight:900;cursor:pointer;background:#fff}
-.controls .shuffle{background:var(--purple);color:#fff}
-.quest{margin-top:16px;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px;text-align:center;box-shadow:5px 5px 0 var(--pink)}
-.quest h3{font-family:"Baloo 2",cursive;font-size:30px}
-.quest button{background:var(--purple);color:#fff;border:2px solid var(--ink);padding:12px 18px;border-radius:999px;font-weight:900;cursor:pointer;margin-top:10px}
+.preview{margin-top:22px;background:linear-gradient(135deg,#EDE9FE,#DBEAFE);border:2px solid var(--ink);border-radius:24px;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;box-shadow:5px 5px 0 var(--purple)}
+.preview h3{font-family:"Baloo 2",cursive;font-size:28px;line-height:1.1}
+.preview p{font-size:13px;color:#5B4A7A}
+.preview a{background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-weight:900;font-size:13px;white-space:nowrap}
 footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;padding:24px 18px}
   .hero-card{max-width:340px;margin:0 auto;width:100%}
   .bento,.subjects{grid-template-columns:1fr}
-  .masonry{columns:2 180px}
-  .wall{min-height:940px}
 }
 @media(max-width:600px){
   header{padding:12px}
@@ -116,20 +93,13 @@ footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
   .hero-btns{flex-direction:column}
   .hero-btns a{width:100%;text-align:center}
   .bento-card,.happy,.subject{padding:16px}
-  .masonry{columns:1}
-  .wall{min-height:1240px}
-  .drag{width:112px}
-  .drag img{height:76px}
-  .gallery-head{flex-direction:column;align-items:flex-start}
-}
-@media(max-width:380px){
-  .drag{width:100px}
-  .wall{min-height:1320px}
+  .preview{flex-direction:column;align-items:flex-start}
+  .preview a{width:100%;text-align:center}
 }
 </style></head><body>
 <div class="topbar">💜 WELCOME TO MY LITTLE WORLD • MADE WITH LOVE, LAUGHTER & A LITTLE CHAOS 💙</div>
-<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html" class="active">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
-<div class="mobile-menu" id="mMenu"><a href="index.html" class="active">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="community.html">COMMUNITY & CONTACT</a></div>
+<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html" class="active">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<div class="mobile-menu" id="mMenu"><a href="index.html" class="active">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></div>
 
 <div class="wrap">
 <div class="hero">
@@ -137,7 +107,7 @@ footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 <span class="pill">🌸 HELLO BESTIE • STEM 12 • 2026 🌸</span>
 <h1>hi, i'm <em>jham!</em><br>welcome to <u>my happy</u><br>little world.</h1>
 <p>Hello! I am Jham, your cheerful classmate who believes that kindness is always in style. I love learning, laughing, and turning small moments into beautiful memories. This is my space, and I am so happy you are here.</p>
-<div class="hero-btns"><a class="a" href="about.html">GET TO KNOW ME →</a><a class="b" href="#gallery">SEE MY MEMORIES ↓</a></div>
+<div class="hero-btns"><a class="a" href="about.html">GET TO KNOW ME →</a><a class="b" href="gallery.html">SEE MY MEMORIES ↓</a></div>
 </div>
 <div class="hero-card"><img src="dp.jpg" alt="Jham"><b>this is me — Jham 💜</b><span>soft heart, bright smile, big dreams</span></div>
 </div>
@@ -149,13 +119,13 @@ footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 <p style="font-size:13px;color:#777">The song that lives rent-free in my head.</p>
 <div class="music-row">
 <div class="disc" id="disc"><i>💜</i></div>
-<div style="flex:1;min-width:0"><b style="font-size:14px">Matilda — Harry Styles</b><br><span id="songStatus" style="font-size:12px;color:#777">Paused • Tap Play to repeat</span></div>
+<div style="flex:1;min-width:0"><b style="font-size:14px">My Favorite Song — Your Artist</b><br><span id="songStatus" style="font-size:12px;color:#777">Paused • Tap Play to repeat</span></div>
 <button class="play off" id="playBtn" onclick="toggleSong()">▶ PLAY</button>
 </div>
 <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
 <div style="display:flex;justify-content:space-between;font-size:11px;color:#999;margin-top:4px"><span id="curTime">0:00</span><span id="durTime">0:00</span></div>
-<p style="font-size:12px;color:#888;margin-top:10px">“You can let it go, you can throw a party full of everyone you know.” — for the days that need a gentle hug.</p>
-<audio id="jhamSong" src="matilda.mp3" loop preload="auto"></audio>
+<p style="font-size:12px;color:#888;margin-top:10px">This song always makes my heart feel soft and happy.</p>
+<audio id="jhamSong" src="song.mp3" loop preload="auto"></audio>
 <div class="mini-grid">
 <div class="mini"><b>💜 My Vibe</b><p>Kind, funny, and always ready to cheer you up.</p></div>
 <div class="mini"><b>🌸 My Superpower</b><p>Making people feel seen, heard, and loved.</p></div>
@@ -177,40 +147,7 @@ footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 <div class="subject blue"><small>SUBJECT 02 • EMTECH 💻</small><h4>Tools + Websites</h4><p>I learned to use digital tools with patience and creativity. From websites to spreadsheets, I discovered how technology can organize ideas beautifully.</p><a href="emtech.html">EXPLORE EMTECH →</a></div>
 </div>
 
-<div class="gallery-head" id="gallery"><div><h2>my gallery <span>— little memories</span></h2><p>Photos 1 to 12. Soft, sweet, and full of stories.</p></div><a href="about.html" style="background:var(--purple);color:#fff;padding:11px 16px;border-radius:999px;font-size:12px;font-weight:900">MORE ABOUT ME →</a></div>
-<div class="masonry">
-<figure><img src="1.jpg"><figcaption>CPAR Mixed Media Film</figcaption></figure>
-<figure><img src="2.jpg"><figcaption>EmTech Hands-On</figcaption></figure>
-<figure><img src="3.jpg"><figcaption>EmTech Hands-On</figcaption></figure>
-<figure><img src="4.jpg"><figcaption>Practical Research 2 Pre-Oral Defense</figcaption></figure>
-<figure><img src="5.jpg"><figcaption>Teachers Day</figcaption></figure>
-<figure><img src="6.jpg"><figcaption>Intramurals Day 1</figcaption></figure>
-<div class="center-note"><b>She collects moments, not just photos. 💜</b><p>Jham believes that every memory, whether loud or quiet, deserves to be remembered with love.</p></div>
-<figure><img src="7.jpg"><figcaption>Intramurals 2026 Day 1</figcaption></figure>
-<figure><img src="8.jpg"><figcaption>Intramurals 2026 Day 1</figcaption></figure>
-<figure><img src="9.jpg"><figcaption>H.O.P.E 2 Cha-Cha Dance</figcaption></figure>
-<figure><img src="10.jpg"><figcaption>Practical Research 2 Title Defense</figcaption></figure>
-<figure><img src="11.jpg"><figcaption>UCSP Jingle Performance Task</figcaption></figure>
-<figure><img src="12.jpg"><figcaption>UCSP Jingle Performance Task</figcaption></figure>
-</div>
-
-<div class="wall-wrap"><h3>📌 drag my photo wall! • PHOTOS 13 TO 22</h3><p>Drag the photos anywhere you like. It works on phone too, just hold and drag.</p>
-<div class="wall" id="wall">
-<div class="drag" data-ox="18" data-oy="18" style="left:18px;top:18px"><img src="13.jpg"><span>H.O.P.E 2 TikTok Video</span></div>
-<div class="drag" data-ox="192" data-oy="18" style="left:192px;top:18px"><img src="14.jpg"><span>NAT Review</span></div>
-<div class="drag" data-ox="366" data-oy="18" style="left:366px;top:18px"><img src="15.jpg"><span>B.A.G.S: Be Aware & Get Seen</span></div>
-<div class="drag" data-ox="540" data-oy="18" style="left:540px;top:18px"><img src="16.jpg"><span>B.A.G.S: Be Aware & Get Seen</span></div>
-<div class="drag" data-ox="18" data-oy="212" style="left:18px;top:212px"><img src="17.jpg"><span>Memory 17</span></div>
-<div class="drag" data-ox="192" data-oy="212" style="left:192px;top:212px"><img src="18.jpg"><span>Memory 18</span></div>
-<div class="drag" data-ox="366" data-oy="212" style="left:366px;top:212px"><img src="19.jpg"><span>Memory 19</span></div>
-<div class="drag" data-ox="540" data-oy="212" style="left:540px;top:212px"><img src="20.jpg"><span>Memory 20</span></div>
-<div class="drag" data-ox="120" data-oy="406" style="left:120px;top:406px"><img src="21.jpg"><span>IPHP Project SOW</span></div>
-<div class="drag" data-ox="380" data-oy="406" style="left:380px;top:406px"><img src="22.jpg"><span>CPAR Found Objects Vlog</span></div>
-</div>
-<div class="controls"><button class="shuffle" onclick="shuffleWall()">↻ SHUFFLE WALL</button><button onclick="resetWall()">RESET WALL</button></div>
-</div>
-
-<div class="quest"><h3>🎲 side quest generator</h3><p id="questText">Click it — this might be your next happy little adventure.</p><button onclick="newQuest()">GIVE ME A SIDE QUEST →</button></div>
+<div class="preview"><div><h3>my gallery — little memories 💜</h3><p>All my favorite school moments in one cozy place.</p></div><a href="gallery.html">OPEN GALLERY →</a></div>
 </div>
 <footer>© 2026 Jham • Jham's Journal • All Rights Reserved • <a href="community.html">Community & Contact</a></footer>
 <script>
@@ -229,18 +166,5 @@ function toggleSong(){
 }
 song.addEventListener('timeupdate',function(){if(song.duration){progressBar.style.width=(song.currentTime/song.duration*100)+'%';}curTime.textContent=fmt(song.currentTime);durTime.textContent=fmt(song.duration);});
 song.addEventListener('ended',function(){song.currentTime=0;song.play();});
-var quests=["Take a photo walk today — 10 photos only, no filter.","Draw anything — just 10 minutes.","Make a cozy playlist: 5 songs, no skipping.","Text a friend you have not talked to in a while.","Try a new vlog idea — film even just 30 seconds.","Go on a side quest: buy a snack you have never tried.","Edit one old photo and make it dreamy.","Compliment someone today — kindness is free."];
-function newQuest(){document.getElementById('questText').textContent=quests[Math.floor(Math.random()*quests.length)];}
-function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
-var wall=document.getElementById('wall');
-document.querySelectorAll('.wall .drag').forEach(function(el){
-  var drag=false,sx=0,sy=0,sl=0,st=0;
-  el.addEventListener('pointerdown',function(e){drag=true;el.setPointerCapture(e.pointerId);var r=el.getBoundingClientRect(),c=wall.getBoundingClientRect();sx=e.clientX;sy=e.clientY;sl=r.left-c.left;st=r.top-c.top;el.style.zIndex=30;});
-  el.addEventListener('pointermove',function(e){if(!drag)return;var c=wall.getBoundingClientRect();var mx=c.width-el.offsetWidth-4,my=c.height-el.offsetHeight-4;el.style.left=clamp(sl+(e.clientX-sx),4,Math.max(4,mx))+'px';el.style.top=clamp(st+(e.clientY-sy),4,Math.max(4,my))+'px';});
-  function end(){drag=false;el.style.zIndex=2;}
-  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
-});
-function shuffleWall(){document.querySelectorAll('.wall .drag').forEach(function(el){var mx=Math.max(10,wall.clientWidth-el.offsetWidth-16),my=Math.max(100,wall.clientHeight-el.offsetHeight-16);el.style.left=Math.floor(Math.random()*mx)+'px';el.style.top=(10+Math.floor(Math.random()*Math.max(10,my-10)))+'px';});}
-function resetWall(){document.querySelectorAll('.wall .drag').forEach(function(el){el.style.left=el.dataset.ox+'px';el.style.top=el.dataset.oy+'px';});}
 </script>
 </body></html>
