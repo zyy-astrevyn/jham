@@ -1,21 +1,119 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MIL ePortfolio | JHAM</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<nav><div class="nav-inner"><a class="logo" href="index.html">JHAM<span>.</span></a><div class="nav-links">
-<a href="index.html">Home</a><a href="about.html">About Me</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EmTech</a><a href="gallery.html">Gallery</a><a href="community.html">Community</a><a href="contact.html">Contact</a></div></div></nav>
-<main class="wrap">
-<span class="pill">Media and Information Literacy</span><h1>MIL <em>ePortfolio</em></h1><p class="lead">What I learned, what challenged me, and how MIL changed how I see media and information.</p>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MIL — Jham's Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--purple:#8B5CF6;--lilac:#EDE9FE;--blue:#BFDBFE;--blue2:#60A5FA;--sky:#EFF6FF;--ink:#2E2440;--pink:#F9A8D4;--paper:#FFFBFE}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:900;letter-spacing:.5px}
+header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
+.logo{font-family:"Baloo 2",cursive;font-size:28px;font-weight:800;line-height:1}
+.logo span{color:var(--purple)}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav a{font-size:12px;font-weight:900;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
+nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
+.menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
+.mobile-menu{display:none;background:#fff;padding:10px 16px;border-bottom:2px solid var(--lilac)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;font-weight:900;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu a.active{color:var(--purple)}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 16px 40px;width:100%}
+.hero{text-align:center}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:900;box-shadow:3px 3px 0 var(--purple)}
+.hero h1{font-family:"Baloo 2",cursive;font-size:clamp(46px,7vw,68px);line-height:.95;margin:14px 0 8px}
+.hero h1 span{color:var(--purple)}
+.hero p{color:#6B5B8A;font-size:15px;max-width:640px;margin:0 auto}
+.card{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:24px;box-shadow:6px 6px 0 var(--blue);margin-top:20px}
+.card h2{font-family:"Baloo 2",cursive;font-size:34px;line-height:1.05}
+.card h2 span{color:var(--purple)}
+.card h3{font-size:14px;margin-top:18px;color:var(--purple);display:flex;align-items:center;gap:8px}
+.card h3 i{font-style:normal;background:var(--lilac);width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.card p{font-size:14px;color:#555;margin-top:6px;line-height:1.7}
+.badge{display:inline-block;background:var(--lilac);border:2px solid var(--ink);padding:6px 12px;font-size:11px;font-weight:900;border-radius:999px;line-height:1.3}
+.photos{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px;max-width:620px}
+.photos figure{background:#FFFBFE;border:2px solid var(--ink);padding:8px;border-radius:18px;box-shadow:3px 3px 0 var(--purple);cursor:zoom-in}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.photos figcaption{font-family:"Baloo 2",cursive;font-size:19px;text-align:center;margin-top:6px;color:var(--purple)}
+.hint{font-size:12px;color:#8B7BA8;margin-top:8px}
+.btns{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.btns a{padding:12px 18px;border-radius:999px;font-weight:900;font-size:13px;border:2px solid var(--ink)}
+.btns a.solid{background:var(--purple);color:#fff}
+.btns a.ghost{background:#fff}
+.quote{background:linear-gradient(135deg,var(--purple),#7C3AED);color:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px;text-align:center;margin-top:20px;box-shadow:5px 5px 0 var(--pink)}
+.quote b{font-family:"Baloo 2",cursive;font-size:clamp(24px,4vw,30px);display:block;line-height:1.2}
+.quote p{font-size:12px;color:#EDE9FE;margin-top:6px}
+.lightbox{position:fixed;inset:0;background:rgba(20,12,40,.92);display:none;align-items:center;justify-content:center;z-index:999;padding:18px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:82vh;border-radius:18px;border:3px solid #fff;object-fit:contain}
+.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Baloo 2",cursive;font-size:20px}
+.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:900}
+footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
+@media(max-width:600px){
+  header{padding:12px}
+  .logo{font-size:24px}
+  nav{display:none}
+  .menu-btn{display:block}
+  .topbar{font-size:11px}
+  .wrap{padding:16px 14px 30px}
+  .card{padding:16px;margin-top:16px}
+  .btns{flex-direction:column}
+  .btns a{width:100%;text-align:center}
+}
+</style></head><body>
+<div class="topbar">💜 MIL • MEDIA & INFORMATION LITERACY • LEARN WITH LOVE 💙</div>
+<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<div class="mobile-menu" id="mMenu"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></div>
 
-<div class="card activity"><h3>1. <span>BROADCASTING</span></h3><img src="images/mil-broadcast.jpg" alt="MIL Broadcasting activity" style="margin:12px 0">
-<div class="ref"><b>What I learned:</b><p>I learned a lot from the activities because we are required to participate while learning and also interact with other people. Sa Broadcasting, natutunan ko na hindi lang basta magsalita sa harap ng camera - kailangan malinaw, totoo, at responsible ka sa information na ibabahagi mo.</p>
-<b>Challenges / Realizations:</b><p>Nakakakaba sa una, lalo na pag kailangan mong mag-perform at makipag-coordinate sa group. Pero doon ko na-realize na teamwork talaga ang broadcasting - walang mag-isa lang.</p>
-<b>How it helped me understand MIL:</b><p>Naintindihan ko na dapat maging maingat sa informations na ginagawa at ibinabahagi natin. Bilang tagapaghatid ng balita, may responsibilidad ka sa mga nakikinig at nanonood sa'yo.</p></div></div>
+<div class="wrap">
+<div class="hero">
+<span class="pill">💜 SUBJECT 01 • MIL 💙</span>
+<h1>mil <span>— my media journey</span></h1>
+<p>Hi bestie! Welcome to my MIL corner. This is where I learned how to see media with kinder eyes and a smarter mind. Every photo, every story, and every headline has a heart behind it.</p>
+</div>
 
-<div class="card activity"><h3>2. <span>Photography Challenge</span></h3><img src="images/mil-photo.jpg" alt="MIL Photography Challenge" style="margin:12px 0">
-<div class="ref"><b>What I learned:</b><p>I learned a lot from the activities because we are required to participate while learning and also interact with other people. Sa Photography, natutunan ko na bawat photo may kwento - at yung kwento na yun, dapat totoo at may respeto sa subject mo.</p>
-<b>Challenges / Realizations:</b><p>About the photography, the angles, the people I should capture. Mahirap pala pumili ng tamang angle at tamang tao na kukunan. Hindi lang basta pindot - kailangan mong isipin kung ano yung gusto mong iparamdam sa titingin.</p>
-<b>How it helped me understand MIL:</b><p>About the informations I should make. Natutunan ko na ang photo ay isa ring uri ng information. Kaya dapat maging maingat tayo sa kung anong image ang ginagawa at pinapakalat natin, kasi nakakaapekto siya sa kung paano maiintindihan ng iba ang isang kwento.</p></div></div>
+<div class="card">
+<span class="badge">✨ ACTIVITY 01 • BROADCASTING 🎙️</span>
+<h2>Broadcasting</h2>
+<div class="photos">
+<figure onclick="openLightbox('mil-a.jpg','Broadcasting')"><img src="mil-a.jpg" alt="Broadcasting"><figcaption>broadcasting — tap to view full screen</figcaption></figure>
+</div>
+<h3><i>🎙️</i> What You Learned From The Activity?</h3>
+<p>I learned so much from this activity because we were encouraged to participate, to learn by doing, and to interact with other people. It helped me become more confident, more expressive, and more aware of how powerful our voices can be when we share stories with care.</p>
+<h3><i>💭</i> What Challenges Or Realizations You Experienced?</h3>
+<p>One of my biggest realizations was how important preparation and teamwork are. I learned that clear communication, good timing, and genuine connection with the audience make every broadcast feel warm, honest, and meaningful.</p>
+<h3><i>💜</i> How The Activity Helped You Understand The Concepts And Importance Of MIL?</h3>
+<p>This activity helped me understand that the information we share should be accurate, thoughtful, and responsible. It taught me to think carefully about the message I create, to respect my audience, and to use media as a tool for kindness and truth.</p>
+</div>
 
-<div class="copyright"><b>© 2026 Jhamaica Claire R. Dacanay. All Rights Reserved.</b><br>Photos and reflections on this page are for school purposes only.</div>
-</main>
-<div class="player"><div class="dot">🎵</div><div class="player-info"><b id="song-title">Jham's Chill Mix - Song 1</b><span>Jham's Playlist</span></div><button id="prev-btn">⏮</button><button id="play-btn">▶</button><button id="next-btn">⏭</button><select id="song-select"></select><audio id="audio"></audio></div>
-<footer><a href="index.html">← Back Home</a></footer><script src="script.js"></script></body></html>
+<div class="card">
+<span class="badge">✨ ACTIVITY 02 • PHOTOGRAPHY CHALLENGE 📸</span>
+<h2>Photography Challenge</h2>
+<div class="photos">
+<figure onclick="openLightbox('mil-b.jpg','Photography Challenge')"><img src="mil-b.jpg" alt="Photography Challenge"><figcaption>photography challenge — tap to view full screen</figcaption></figure>
+</div>
+<h3><i>📸</i> What You Learned From The Activity?</h3>
+<p>I learned a lot from this activity because we were encouraged to participate while learning and to interact with other people. It taught me that photography is not just about taking pictures, it is about noticing beautiful moments and capturing them with intention and love.</p>
+<h3><i>💭</i> What Challenges Or Realizations You Experienced?</h3>
+<p>For photography, the biggest challenges were the angles and choosing the people I should capture. I realized that a great photo needs patience, empathy, and a gentle eye for details that truly matter.</p>
+<h3><i>💜</i> How The Activity Helped You Understand The Concepts And Importance Of MIL?</h3>
+<p>This activity helped me understand the kind of information I should create. It reminded me that every image tells a story, so I should always share photos that are truthful, respectful, and filled with positive meaning.</p>
+</div>
+
+<div class="quote"><b>“media with a kind heart and a smart mind.”</b><p>— Jham, Jham's Journal</p></div>
+<div class="btns"><a class="solid" href="emtech.html">NEXT: EMTECH →</a><a class="ghost" href="about.html">← BACK TO ABOUT</a></div>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full screen photo"><p id="lightboxCaption"></p></div>
+<footer>© 2026 Jham • Jham's Journal • All Rights Reserved</footer>
+<script>
+function openLightbox(src,cap){var lb=document.getElementById('lightbox');document.getElementById('lightboxImg').src=src;document.getElementById('lightboxCaption').textContent=cap;lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLightbox();});
+</script>
+</body></html>
