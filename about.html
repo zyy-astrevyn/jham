@@ -1,22 +1,65 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About Me | JHAM</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<nav><div class="nav-inner"><a class="logo" href="index.html">JHAM<span>.</span></a><div class="nav-links">
-<a href="index.html">Home</a><a href="about.html" class="active">About Me</a><a href="mil.html">MIL</a><a href="emtech.html">EmTech</a><a href="gallery.html">Gallery</a><a href="community.html">Community</a><a href="contact.html">Contact</a></div></div></nav>
-<main class="wrap">
-<span class="pill">About Me</span><h1>Get to know <em>Jham</em></h1>
-<p class="lead">Hi my name is Jham, I can make you laugh everytime I speak about something. We can share deep talks but also laugh at the most random things.</p>
-<div class="grid two">
-<div class="card"><h3>💜 Who am I?</h3><p>I'm <b>Jhamaica Claire R. Dacanay</b>, STEM 12 - LIMPENGCO. Bubbly, funny, at empath - yun yung tatlong salita na pinaka nagde-describe sa akin.</p><p style="margin-top:10px">Gusto kong maalala ako ng tao bilang yung taong marunong makinig at umintindi. Yung kaya kong ilagay ang sarili ko sa sitwasyon mo para mas maunawaan kita, hindi lang para mag-advise, kundi para samahan ka.</p><p style="margin-top:10px">Kaya kahit deep talks o kalokohan lang, safe ka sa akin.</p></div>
-<div class="card"><h3>🎯 My Goal</h3><p style="font-size:28px;font-weight:900;color:var(--blue)">To be a nurse</p><p>Gusto kong maging nurse balang araw - kasi yun yung trabaho na pinagsasama yung pagiging empath ko at yung gusto kong tumulong sa ibang tao. Yung pag-intindi, pag-aalaga, at pagiging nandiyan para sa iba, dun ako magaling.</p></div>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Jham's Little Corner</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--purple:#8B5CF6;--purple2:#A78BFA;--lblue:#BFDBFE;--lblue2:#E0F2FE;--ink:#3B2F4A;--bg:#FDF4FF}
+body{font-family:Quicksand,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:100;background:rgba(253,244,255,.95);backdrop-filter:blur(10px);border-bottom:2px solid var(--lblue);display:flex;justify-content:space-between;align-items:center;padding:12px 18px;gap:10px}
+.logo{font-family:Caveat,cursive;font-size:32px;font-weight:700}.logo span{color:var(--purple)}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{font-size:11px;font-weight:700;padding:9px 14px;border-radius:999px;white-space:nowrap}nav a.active,nav a:hover{background:var(--purple);color:#fff}
+.menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
+.mobile-menu{display:none;background:#fff;border-bottom:2px solid var(--lblue);padding:8px 14px}.mobile-menu.open{display:block}.mobile-menu a{display:block;font-weight:700;font-size:13px;padding:12px 6px;border-bottom:1px solid #F3E8FF}
+.wrap{max-width:1060px;margin:0 auto;padding:22px 16px 40px;width:100%}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:center;margin-top:10px}
+.hero-text{display:flex;flex-direction:column;justify-content:center;min-width:0;align-items:flex-start}
+h1{font-family:Caveat,cursive;font-size:clamp(44px,6vw,64px);line-height:1;margin:0}h1 span{color:var(--purple)}
+.strand{display:inline-flex;background:var(--lblue2);border:2px solid var(--purple2);padding:7px 14px;font-size:12px;font-weight:700;border-radius:999px;margin-top:10px}
+.hero-text p{color:#6B5B7A;margin-top:12px;font-size:15px}
+.btns{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}.btns a{padding:13px 20px;border-radius:999px;font-weight:700;font-size:13px}.btns a.solid{background:var(--purple);color:#fff;box-shadow:0 6px 0 #DDD6FE}.btns a.ghost{background:#fff;border:2px solid var(--purple2)}
+.photo{background:#fff;border:2px solid var(--purple2);padding:12px;border-radius:22px;box-shadow:8px 8px 0 var(--lblue);transform:rotate(1.5deg);width:100%;max-width:340px;justify-self:center}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.photo p{font-family:Caveat,cursive;font-size:24px;text-align:center;margin-top:8px}
+.card{background:#fff;border:2px solid #E9D5FF;border-radius:22px;padding:22px;box-shadow:0 8px 0 #EDE9FE;margin-top:18px}
+.card h2{font-family:Caveat,cursive;font-size:34px}.card h2 span{color:var(--purple)}.card p{color:#6B5B7A}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.mini{background:#fff;border:2px solid #E9D5FF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}.mini .tag{font-size:10px;font-weight:700;letter-spacing:1px;color:var(--purple)}.mini b{font-size:15px}.mini p{font-size:13px;color:#6B5B7A}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.list>div{background:#fff;border:2px solid #E9D5FF;border-radius:18px;padding:18px}.list h3{font-family:Caveat,cursive;font-size:30px}.list p{font-size:13px;color:#6B5B7A;margin-top:6px}
+.quote{background:var(--purple);color:#fff;border-radius:20px;padding:22px;text-align:center;margin-top:18px}.quote b{font-family:Caveat,cursive;font-size:clamp(24px,4vw,30px);display:block}.quote p{font-size:12px;color:#EDE9FE;margin-top:6px}
+footer{text-align:center;padding:24px 16px;font-size:12px;color:#888}
+@media(max-width:900px){.wrap{max-width:720px}.hero{grid-template-columns:1fr;gap:22px;text-align:center}.hero-text{align-items:center}.btns{justify-content:center}.photo{max-width:320px;margin:0 auto}.grid3,.list{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+header{padding:10px 12px}.logo{font-size:25px}nav{display:none}.menu-btn{display:block}.wrap{padding:16px 14px 30px}.hero{gap:18px}.btns{flex-direction:column;width:100%}.btns a{width:100%}.photo{max-width:280px;transform:rotate(0deg)}.grid3,.list{grid-template-columns:1fr;gap:12px}.card{padding:16px}
+}
+@media(max-width:380px){h1{font-size:38px}.photo{max-width:100%}nav a{padding:6px 8px}}
+</style></head><body>
+<header><div class="logo">jham's <span>little corner</span> 💜</div><nav><a href="index.html">HOME</a><a href="about.html" class="active">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<div class="mobile-menu" id="mMenu"><a href="index.html">HOME</a><a href="about.html" class="active">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="community.html">COMMUNITY & CONTACT</a></div>
+<div class="wrap">
+<div class="hero">
+<div class="hero-text">
+<h1>about <span>me 💜</span></h1>
+<span class="strand">✦ STEM 12 - LIMPENGCO ✦</span>
+<p>Hi! My name is Jham. I can make you laugh every time I speak about something. We can share deep talks, but also laugh at the most random things. I am bubbly, funny, and an empath, and I love making people feel comfortable just by being myself.</p>
+<div class="btns"><a class="solid" href="mil.html">SEE MY MIL WORK →</a><a class="ghost" href="community.html">SAY HI TO ME ↓</a></div>
 </div>
-<h2>My World</h2><div class="grid">
-<div class="card"><h3>🎧 Interests</h3><span class="tag">Listening to music</span><p style="margin-top:10px">Music is my comfort. Pang-deep talk, pang-journal, pang-good vibes - lahat may soundtrack sa akin.</p></div>
-<div class="card"><h3>📓 Hobbies</h3><span class="tag">Journaling</span><p style="margin-top:10px">Dito ko nilalabas lahat - yung saya, lungkot, overthinking, at mga random thoughts ko. Parang kausap ko sarili ko.</p></div>
-<div class="card"><h3>✨ Skills / Talents</h3><span class="tag">Writing</span><span class="tag">Dancing</span><span class="tag">Singing</span><p style="margin-top:10px">Writing para sa feelings, dancing at singing para sa energy. Bubbly talaga pag nasa mood.</p></div>
+<div class="photo"><img src="dp.jpg" alt="Jham"><p>this is me — Jhamaica Claire 💜</p></div>
 </div>
-<div class="quote" style="margin-top:20px">"We can share deep talks but also laugh at the most random things." - Jham</div>
-<div class="copyright"><b>© 2026 Jhamaica Claire R. Dacanay. All Rights Reserved.</b><br>All content on this page is original and for school purposes only.</div>
-</main>
-<div class="player"><div class="dot">🎵</div><div class="player-info"><b id="song-title">Jham's Chill Mix - Song 1</b><span>Jham's Playlist</span></div><button id="prev-btn">⏮</button><button id="play-btn">▶</button><button id="next-btn">⏭</button><select id="song-select"></select><audio id="audio"></audio></div>
-<footer><a href="index.html">← Back Home</a> • <a href="contact.html">Contact Me</a></footer>
-<script src="script.js"></script></body></html>
+<div class="card"><h2>3 words about <span>me</span></h2><p style="margin-top:8px"><b>Bubbly • Funny • Empath</b></p><p style="margin-top:8px">I want people to remember that I can understand what they are going through. I always try to put myself in their situation, so I can understand them even better.</p></div>
+<div class="grid3">
+<div class="mini"><span class="tag">LITTLE FACT 01 • INTEREST</span><b>Listening to music</b><p>Music is my comfort, my energy, and my favorite way to feel everything a little deeper.</p></div>
+<div class="mini"><span class="tag">LITTLE FACT 02 • HOBBY</span><b>Journaling</b><p>I love writing down my thoughts, my feelings, and all the little moments I never want to forget.</p></div>
+<div class="mini"><span class="tag">LITTLE FACT 03 • DREAM</span><b>To be a nurse</b><p>I want to care for people professionally, with the same kindness and empathy I give every day.</p></div>
+</div>
+<div class="list">
+<div><h3>my interest</h3><p>Listening to music — soft songs, happy songs, and songs that feel like a hug.</p></div>
+<div><h3>my hobby</h3><p>Journaling — writing my thoughts, my dreams, and my favorite memories.</p></div>
+<div><h3>my skills</h3><p><b>Writing, Dancing, Singing</b> — I express myself best when I write, move, and sing with my whole heart.</p></div>
+<div><h3>my dream</h3><p>To be a nurse — to help, to comfort, and to make people feel cared for.</p></div>
+</div>
+<div class="quote"><b>“Laugh loudly, listen deeply, love kindly.”</b><p>— Jham, Jham's Little Corner</p></div>
+</div>
+<footer>© 2026 Jhamaica Claire R. Dacanay • Jham's Little Corner • All Rights Reserved</footer>
+</body></html>
