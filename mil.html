@@ -2,109 +2,109 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MIL — Jham's Journal</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--purple:#8B5CF6;--lilac:#EDE9FE;--blue:#BFDBFE;--blue2:#60A5FA;--sky:#EFF6FF;--ink:#2E2440;--pink:#F9A8D4;--paper:#FFFBFE}
 html{scroll-behavior:smooth}
-body{font-family:Nunito,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+body{font-family:Inter,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:900;letter-spacing:.5px}
+.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:800;letter-spacing:.5px}
 header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
-.logo{font-family:"Baloo 2",cursive;font-size:28px;font-weight:800;line-height:1}
+.logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;line-height:1;letter-spacing:2px}
 .logo span{color:var(--purple)}
 nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-nav a{font-size:12px;font-weight:900;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
+nav a{font-size:12px;font-weight:800;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
 nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
 .menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
 .mobile-menu{display:none;background:#fff;padding:10px 16px;border-bottom:2px solid var(--lilac)}
 .mobile-menu.open{display:block}
-.mobile-menu a{display:block;font-weight:900;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
+.mobile-menu a{display:block;font-weight:800;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
 .mobile-menu a:last-child{border-bottom:none}
 .mobile-menu a.active{color:var(--purple)}
 .wrap{max-width:1060px;margin:0 auto;padding:24px 16px 40px;width:100%}
 .hero{text-align:center}
-.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:900;box-shadow:3px 3px 0 var(--purple)}
-.hero h1{font-family:"Baloo 2",cursive;font-size:clamp(46px,7vw,68px);line-height:.95;margin:14px 0 8px}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:3px 3px 0 var(--purple)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(52px,7vw,72px);line-height:1.05;margin:14px 0 8px;letter-spacing:1px}
 .hero h1 span{color:var(--purple)}
 .hero p{color:#6B5B8A;font-size:15px;max-width:640px;margin:0 auto}
 .card{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:24px;box-shadow:6px 6px 0 var(--blue);margin-top:20px}
-.card h2{font-family:"Baloo 2",cursive;font-size:34px;line-height:1.05;text-align:center}
+.card h2{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:36px;letter-spacing:1px;line-height:1.05;text-align:center}
 .card h2 span{color:var(--purple)}
 .card h3{font-size:14px;margin-top:18px;color:var(--purple);display:flex;align-items:center;gap:8px}
 .card h3 i{font-style:normal;background:var(--lilac);width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
 .card p{font-size:14px;color:#555;margin-top:6px;line-height:1.7}
-.badge{display:block;width:fit-content;margin:0 auto;background:var(--lilac);border:2px solid var(--ink);padding:6px 12px;font-size:11px;font-weight:900;border-radius:999px;line-height:1.3}
+.badge{display:block;width:fit-content;margin:0 auto;background:var(--lilac);border:2px solid var(--ink);padding:6px 12px;font-size:11px;font-weight:800;border-radius:999px;line-height:1.3}
 .photos{display:grid;grid-template-columns:1fr;gap:14px;margin:16px auto 0;max-width:560px;justify-items:center}
 .photos figure{background:#FFFBFE;border:2px solid var(--ink);padding:8px;border-radius:18px;box-shadow:3px 3px 0 var(--purple);cursor:zoom-in;width:100%}
 .photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
-.photos figcaption{font-family:"Baloo 2",cursive;font-size:19px;text-align:center;margin-top:6px;color:var(--purple)}
+.photos figcaption{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:22px;letter-spacing:1px;text-align:center;margin-top:6px;color:var(--purple)}
 .btns{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
-.btns a{padding:12px 18px;border-radius:999px;font-weight:900;font-size:13px;border:2px solid var(--ink)}
+.btns a{padding:12px 18px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid var(--ink)}
 .btns a.solid{background:var(--purple);color:#fff}
 .btns a.ghost{background:#fff}
 .quote{background:linear-gradient(135deg,var(--purple),#7C3AED);color:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px;text-align:center;margin-top:20px;box-shadow:5px 5px 0 var(--pink)}
-.quote b{font-family:"Baloo 2",cursive;font-size:clamp(24px,4vw,30px);display:block;line-height:1.2}
+.quote b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(28px,4vw,34px);letter-spacing:1px;display:block;line-height:1.2}
 .quote p{font-size:12px;color:#EDE9FE;margin-top:6px}
 .lightbox{position:fixed;inset:0;background:rgba(20,12,40,.92);display:none;align-items:center;justify-content:center;z-index:999;padding:18px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:92vw;max-height:82vh;border-radius:18px;border:3px solid #fff;object-fit:contain}
-.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Baloo 2",cursive;font-size:20px}
-.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:900}
+.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px}
+.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:800}
 footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 @media(max-width:600px){
-  header{padding:12px}
-  .logo{font-size:24px}
-  nav{display:none}
-  .menu-btn{display:block}
-  .topbar{font-size:11px}
-  .wrap{padding:16px 14px 30px}
-  .card{padding:16px;margin-top:16px}
-  .photos{max-width:100%}
-  .btns{flex-direction:column}
-  .btns a{width:100%;text-align:center}
+header{padding:12px}
+.logo{font-size:26px}
+nav{display:none}
+.menu-btn{display:block}
+.topbar{font-size:11px}
+.wrap{padding:16px 14px 30px}
+.card{padding:16px;margin-top:16px}
+.photos{max-width:100%}
+.btns{flex-direction:column}
+.btns a{width:100%;text-align:center}
 }
 </style></head><body>
 <div class="topbar">💜 MIL • MEDIA & INFORMATION LITERACY • LEARN WITH LOVE 💙</div>
-<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<header><div class="logo">Jham <span>• My World</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
 <div class="mobile-menu" id="mMenu"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html" class="active">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></div>
 <div class="wrap">
 <div class="hero">
 <span class="pill">💜 SUBJECT 01 • MIL 💙</span>
-<h1>mil <span>— my media journey</span></h1>
-<p>Hi bestie! Welcome to my MIL corner. This is where I learned how to see media with kinder eyes and a smarter mind. Every photo, every story, and every headline has a heart behind it.</p>
+<h1>MIL <span>— My Media Journey</span></h1>
+<p>Hi Bestie! Welcome To My MIL Corner. This Is Where I Learned How To See Media With Kinder Eyes And A Smarter Mind. Every Photo, Every Story, And Every Headline Has A Heart Behind It.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 01 • BROADCASTING 🎙️</span>
 <h2>Broadcasting</h2>
 <div class="photos">
-<figure onclick="openLightbox('mil-a.jpg','Broadcasting')"><img src="mil-a.jpg" alt="Broadcasting"><figcaption>broadcasting — tap to view full screen</figcaption></figure>
+<figure onclick="openLightbox('mil-a.jpg','Broadcasting')"><img src="mil-a.jpg" alt="Broadcasting"><figcaption>Broadcasting — Tap To View Full Screen</figcaption></figure>
 </div>
 <h3><i>🎙️</i> What You Learned From The Activity?</h3>
-<p>I learned so much from this activity because we were encouraged to participate, to learn by doing, and to interact with other people. It helped me become more confident, more expressive, and more aware of how powerful our voices can be when we share stories with care.</p>
+<p>I Learned So Much From This Activity Because We Were Encouraged To Participate, To Learn By Doing, And To Interact With Other People. It Helped Me Become More Confident, More Expressive, And More Aware Of How Powerful Our Voices Can Be When We Share Stories With Care.</p>
 <h3><i>💭</i> What Challenges Or Realizations You Experienced?</h3>
-<p>One of my biggest realizations was how important preparation and teamwork are. I learned that clear communication, good timing, and genuine connection with the audience make every broadcast feel warm, honest, and meaningful.</p>
+<p>One Of My Biggest Realizations Was How Important Preparation And Teamwork Are. I Learned That Clear Communication, Good Timing, And Genuine Connection With The Audience Make Every Broadcast Feel Warm, Honest, And Meaningful.</p>
 <h3><i>💜</i> How The Activity Helped You Understand The Concepts And Importance Of MIL?</h3>
-<p>This activity helped me understand that the information we share should be accurate, thoughtful, and responsible. It taught me to think carefully about the message I create, to respect my audience, and to use media as a tool for kindness and truth.</p>
+<p>This Activity Helped Me Understand That The Information We Share Should Be Accurate, Thoughtful, And Responsible. It Taught Me To Think Carefully About The Message I Create, To Respect My Audience, And To Use Media As A Tool For Kindness And Truth.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 02 • PHOTOGRAPHY CHALLENGE 📸</span>
 <h2>Photography Challenge</h2>
 <div class="photos">
-<figure onclick="openLightbox('mil-b.jpg','Photography Challenge')"><img src="mil-b.jpg" alt="Photography Challenge"><figcaption>photography challenge — tap to view full screen</figcaption></figure>
+<figure onclick="openLightbox('mil-b.jpg','Photography Challenge')"><img src="mil-b.jpg" alt="Photography Challenge"><figcaption>Photography Challenge — Tap To View Full Screen</figcaption></figure>
 </div>
 <h3><i>📸</i> What You Learned From The Activity?</h3>
-<p>I learned a lot from this activity because we were encouraged to participate while learning and to interact with other people. It taught me that photography is not just about taking pictures, it is about noticing beautiful moments and capturing them with intention and love.</p>
+<p>I Learned A Lot From This Activity Because We Were Encouraged To Participate While Learning And To Interact With Other People. It Taught Me That Photography Is Not Just About Taking Pictures, It Is About Noticing Beautiful Moments And Capturing Them With Intention And Love.</p>
 <h3><i>💭</i> What Challenges Or Realizations You Experienced?</h3>
-<p>For photography, the biggest challenges were the angles and choosing the people I should capture. I realized that a great photo needs patience, empathy, and a gentle eye for details that truly matter.</p>
+<p>For Photography, The Biggest Challenges Were The Angles And Choosing The People I Should Capture. I Realized That A Great Photo Needs Patience, Empathy, And A Gentle Eye For Details That Truly Matter.</p>
 <h3><i>💜</i> How The Activity Helped You Understand The Concepts And Importance Of MIL?</h3>
-<p>This activity helped me understand the kind of information I should create. It reminded me that every image tells a story, so I should always share photos that are truthful, respectful, and filled with positive meaning.</p>
+<p>This Activity Helped Me Understand The Kind Of Information I Should Create. It Reminded Me That Every Image Tells A Story, So I Should Always Share Photos That Are Truthful, Respectful, And Filled With Positive Meaning.</p>
 </div>
-<div class="quote"><b>“media with a kind heart and a smart mind.”</b><p>— Jham, Jham's Journal</p></div>
+<div class="quote"><b>“Media With A Kind Heart And A Smart Mind.”</b><p>— Jham, Jham's Journal</p></div>
 <div class="btns"><a class="solid" href="emtech.html">NEXT: EMTECH →</a><a class="ghost" href="about.html">← BACK TO ABOUT</a></div>
 </div>
-<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full screen photo"><p id="lightboxCaption"></p></div>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full Screen Photo"><p id="lightboxCaption"></p></div>
 <footer>© 2026 Jham • Jham's Journal • All Rights Reserved</footer>
 <script>
 function openLightbox(src,cap){var lb=document.getElementById('lightbox');document.getElementById('lightboxImg').src=src;document.getElementById('lightboxCaption').textContent=cap;lb.classList.add('open');document.body.style.overflow='hidden';}
