@@ -2,104 +2,100 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gallery — Jham's Journal</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--purple:#8B5CF6;--purple2:#A78BFA;--lilac:#EDE9FE;--blue:#BFDBFE;--blue2:#60A5FA;--sky:#EFF6FF;--ink:#2E2440;--pink:#F9A8D4;--paper:#FFFBFE}
 html{scroll-behavior:smooth}
-body{font-family:Nunito,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+body{font-family:Inter,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:900;letter-spacing:.5px}
+.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:800;letter-spacing:.5px}
 header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
-.logo{font-family:"Baloo 2",cursive;font-size:28px;font-weight:800;line-height:1}
+.logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;line-height:1;letter-spacing:2px}
 .logo span{color:var(--purple)}
 nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-nav a{font-size:12px;font-weight:900;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
+nav a{font-size:12px;font-weight:800;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
 nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
 .menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
 .mobile-menu{display:none;background:#fff;padding:10px 16px;border-bottom:2px solid var(--lilac)}
 .mobile-menu.open{display:block}
-.mobile-menu a{display:block;font-weight:900;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
+.mobile-menu a{display:block;font-weight:800;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
 .mobile-menu a:last-child{border-bottom:none}
 .mobile-menu a.active{color:var(--purple)}
 .wrap{max-width:1120px;margin:0 auto;padding:24px 18px 40px;width:100%}
 .hero{text-align:center}
-.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:900;box-shadow:3px 3px 0 var(--purple)}
-.hero h1{font-family:"Baloo 2",cursive;font-size:clamp(46px,7vw,68px);line-height:.95;margin:14px 0 8px}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:3px 3px 0 var(--purple)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(52px,7vw,72px);line-height:1.05;margin:14px 0 8px;letter-spacing:1px}
 .hero h1 span{color:var(--purple)}
 .hero p{color:#6B5B8A;font-size:15px;max-width:640px;margin:0 auto}
 .filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.filters button{border:2px solid var(--ink);background:#fff;padding:9px 14px;border-radius:999px;font-weight:900;font-size:12px;cursor:pointer}
+.filters button{border:2px solid var(--ink);background:#fff;padding:9px 14px;border-radius:999px;font-weight:800;font-size:12px;cursor:pointer}
 .filters button.active{background:var(--purple);color:#fff}
 .masonry{columns:3 200px;column-gap:14px;margin-top:20px}
 .masonry figure{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:8px;margin-bottom:14px;break-inside:avoid;box-shadow:3px 3px 0 var(--blue);cursor:zoom-in}
 .masonry img{width:100%;border-radius:12px;object-fit:cover}
-.masonry figcaption{font-family:"Baloo 2",cursive;font-size:17px;text-align:center;margin-top:6px;color:var(--purple)}
+.masonry figcaption{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:22px;letter-spacing:1px;text-align:center;margin-top:6px;color:var(--purple)}
 .center-note{background:#fff;border:2px dashed var(--purple);border-radius:18px;padding:16px;text-align:center;margin-bottom:14px;break-inside:avoid;box-shadow:3px 3px 0 var(--pink)}
-.center-note b{font-family:"Baloo 2",cursive;font-size:24px}
+.center-note b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:28px;letter-spacing:1px}
 .center-note p{font-size:12px;color:#777}
 .btns{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
-.btns a{padding:12px 18px;border-radius:999px;font-weight:900;font-size:13px;border:2px solid var(--ink)}
+.btns a{padding:12px 18px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid var(--ink)}
 .btns a.solid{background:var(--purple);color:#fff}
 .btns a.ghost{background:#fff}
 .lightbox{position:fixed;inset:0;background:rgba(20,12,40,.92);display:none;align-items:center;justify-content:center;z-index:999;padding:18px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:92vw;max-height:82vh;border-radius:18px;border:3px solid #fff;object-fit:contain}
-.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Baloo 2",cursive;font-size:20px}
-.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:900}
+.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px}
+.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:800}
 footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 @media(max-width:900px){.masonry{columns:2 180px}}
 @media(max-width:600px){
-  header{padding:12px}
-  .logo{font-size:24px}
-  nav{display:none}
-  .menu-btn{display:block}
-  .topbar{font-size:11px}
-  .masonry{columns:1}
-  .btns{flex-direction:column}
-  .btns a{width:100%;text-align:center}
+header{padding:12px}
+.logo{font-size:26px}
+nav{display:none}
+.menu-btn{display:block}
+.topbar{font-size:11px}
+.masonry{columns:1}
+.btns{flex-direction:column}
+.btns a{width:100%;text-align:center}
 }
 </style></head><body>
 <div class="topbar">💜 MY GALLERY • LITTLE MEMORIES, BIG LOVE 💙</div>
-<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html" class="active">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<header><div class="logo">Jham <span>• My World</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html" class="active">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
 <div class="mobile-menu" id="mMenu"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html">EMTECH</a><a href="gallery.html" class="active">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></div>
-
 <div class="wrap">
 <div class="hero">
 <span class="pill">💜 GALLERY • MY FAVORITE MOMENTS 💙</span>
-<h1>my gallery <span>— little memories</span></h1>
-<p>Hi bestie! This is my favorite corner. Every photo here is a small piece of my heart, from school days to silly moments that turned into core memories.</p>
+<h1>My Gallery <span>— Little Memories</span></h1>
+<p>Hi Bestie! This Is My Favorite Corner. Every Photo Here Is A Small Piece Of My Heart, From School Days To Silly Moments That Turned Into Core Memories.</p>
 <div class="filters">
-<button class="active" onclick="filterGallery('all',this)">ALL</button>
-<button onclick="filterGallery('school',this)">SCHOOL</button>
-<button onclick="filterGallery('fun',this)">FUN & FRIENDS</button>
-<button onclick="filterGallery('events',this)">EVENTS</button>
+<button class="active" onclick="filterGallery('all',this)">All</button>
+<button onclick="filterGallery('school',this)">School</button>
+<button onclick="filterGallery('fun',this)">Fun & Friends</button>
+<button onclick="filterGallery('events',this)">Events</button>
 </div>
 </div>
-
 <div class="masonry" id="masonry">
-<figure data-cat="school" onclick="openLightbox('1.jpg','FINAL RESEARCH DEFENSE')"><img src="1.jpg"><figcaption>Final Research Defense</figcaption></figure>
-<figure data-cat="events" onclick="openLightbox('2.jpg','INTRAMS')"><img src="2.jpg"><figcaption>INTRAMS</figcaption></figure>
-<figure data-cat="school" onclick="openLightbox('3.jpg','TITLE DEFENSE')"><img src="3.jpg"><figcaption>TITLE DEFENSE</figcaption></figure>
-<figure data-cat="fun" onclick="openLightbox('4.jpg','SHOW OFF SECTION')"><img src="4.jpg"><figcaption>SHOW OFF SECTION</figcaption></figure>
-<figure data-cat="school" onclick="openLightbox('5.jpg','JOURNALISM DSPC')"><img src="5.jpg"><figcaption>JOURNALISM DSPC</figcaption></figure>
-<div class="center-note"><b>She collects moments, not just photos. 💜</b><p>Jham believes that every memory, whether loud or quiet, deserves to be remembered with love.</p></div>
-<figure data-cat="school" onclick="openLightbox('6.jpg','EDITORIAL WRITING SESSION')"><img src="6.jpg"><figcaption>EDITORIAL WRITING SESSION</figcaption></figure>
+<figure data-cat="school" onclick="openLightbox('1.jpg','Final Research Defense')"><img src="1.jpg"><figcaption>Final Research Defense</figcaption></figure>
+<figure data-cat="events" onclick="openLightbox('2.jpg','Intrams')"><img src="2.jpg"><figcaption>Intrams</figcaption></figure>
+<figure data-cat="school" onclick="openLightbox('3.jpg','Title Defense')"><img src="3.jpg"><figcaption>Title Defense</figcaption></figure>
+<figure data-cat="fun" onclick="openLightbox('4.jpg','Show Off Section')"><img src="4.jpg"><figcaption>Show Off Section</figcaption></figure>
+<figure data-cat="school" onclick="openLightbox('5.jpg','Journalism DSPC')"><img src="5.jpg"><figcaption>Journalism DSPC</figcaption></figure>
+<div class="center-note"><b>She Collects Moments, Not Just Photos. 💜</b><p>Jham Believes That Every Memory, Whether Loud Or Quiet, Deserves To Be Remembered With Love.</p></div>
+<figure data-cat="school" onclick="openLightbox('6.jpg','Editorial Writing Session')"><img src="6.jpg"><figcaption>Editorial Writing Session</figcaption></figure>
 </div>
-
 <div class="btns"><a class="solid" href="community.html">NEXT: COMMUNITY & CONTACT →</a><a class="ghost" href="index.html">← BACK TO HOME</a></div>
 </div>
-
-<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full screen photo"><p id="lightboxCaption"></p></div>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full Screen Photo"><p id="lightboxCaption"></p></div>
 <footer>© 2026 Jham • Jham's Journal • All Rights Reserved</footer>
 <script>
 function filterGallery(cat,btn){
-  document.querySelectorAll('.filters button').forEach(function(b){b.classList.remove('active');});
-  btn.classList.add('active');
-  document.querySelectorAll('#masonry figure').forEach(function(f){
-    if(cat==='all'||f.dataset.cat===cat){f.style.display='';}else{f.style.display='none';}
-  });
+document.querySelectorAll('.filters button').forEach(function(b){b.classList.remove('active');});
+btn.classList.add('active');
+document.querySelectorAll('#masonry figure').forEach(function(f){
+if(cat==='all'||f.dataset.cat===cat){f.style.display='';}else{f.style.display='none';}
+});
 }
 function openLightbox(src,cap){var lb=document.getElementById('lightbox');document.getElementById('lightboxImg').src=src;document.getElementById('lightboxCaption').textContent=cap;lb.classList.add('open');document.body.style.overflow='hidden';}
 function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
