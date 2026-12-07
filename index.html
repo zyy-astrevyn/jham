@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jham — My Little World</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--purple:#8B5CF6;--purple2:#A78BFA;--lilac:#EDE9FE;--blue:#BFDBFE;--blue2:#60A5FA;--sky:#EFF6FF;--ink:#2E2440;--pink:#F9A8D4;--paper:#FFFBFE}
@@ -12,7 +12,7 @@ a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 .topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:800;letter-spacing:.5px}
 header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
-.logo{font-family:"Playfair Display",serif;font-size:28px;font-weight:800;line-height:1;letter-spacing:-.5px}
+.logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;line-height:1;letter-spacing:2px}
 .logo span{color:var(--purple)}
 nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 nav a{font-size:12px;font-weight:800;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
@@ -29,7 +29,7 @@ nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--
 .hero:after{content:"☁️";position:absolute;left:18px;bottom:10px;font-size:28px}
 .hero-text{position:relative;z-index:2}
 .pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:3px 3px 0 var(--purple)}
-.hero h1{font-family:"Playfair Display",serif;font-size:clamp(44px,6.5vw,64px);line-height:1.05;margin:16px 0 10px;letter-spacing:-1px}
+.hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(52px,7vw,72px);line-height:1.05;margin:16px 0 10px;letter-spacing:2px}
 .hero h1 em{font-style:italic;color:var(--purple)}
 .hero h1 u{text-decoration:none;background:linear-gradient(transparent 65%,#FEF08A 65%);padding:0 4px}
 .hero p{color:#5B4A7A;font-size:15px;max-width:520px}
@@ -40,12 +40,12 @@ nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--
 .hero-btns a:hover{transform:translateY(-2px);box-shadow:3px 3px 0 var(--purple)}
 .hero-card{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:14px;box-shadow:8px 8px 0 var(--purple);transform:rotate(1.2deg);position:relative;z-index:2}
 .hero-card img{width:100%;aspect-ratio:4/4.2;object-fit:cover;border-radius:18px}
-.hero-card b{font-family:"Playfair Display",serif;font-size:22px;display:block;text-align:center;margin-top:8px}
+.hero-card b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:28px;letter-spacing:1px;display:block;text-align:center;margin-top:8px}
 .hero-card span{font-size:12px;color:#7A6A9A;display:block;text-align:center}
 .wave{height:28px;background:linear-gradient(135deg,#EDE9FE,#DBEAFE);mask:radial-gradient(14px at 50% 0,#000 98%,#0000) 0 0/28px 28px repeat-x;-webkit-mask:radial-gradient(14px at 50% 0,#000 98%,#0000) 0 0/28px 28px repeat-x;margin-top:-2px}
 .bento{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:22px}
 .bento-card{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px;box-shadow:5px 5px 0 var(--blue)}
-.bento-card h3{font-family:"Playfair Display",serif;font-size:28px;line-height:1.1}
+.bento-card h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:34px;letter-spacing:1px;line-height:1.1}
 .bento-card h3 span{color:var(--purple)}
 .music-row{display:flex;gap:14px;align-items:center;margin-top:14px}
 .disc{width:66px;height:66px;border-radius:50%;background:conic-gradient(from 0deg,var(--purple),var(--pink),var(--blue),var(--purple));display:flex;align-items:center;justify-content:center;flex-shrink:0;animation:spin 5s linear infinite;animation-play-state:paused;border:3px solid var(--ink)}
@@ -61,7 +61,7 @@ nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--
 .mini b{font-size:13px}
 .mini p{font-size:12px;color:#6B5B8A;margin-top:3px}
 .happy{background:linear-gradient(135deg,var(--purple),#7C3AED);color:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px;box-shadow:5px 5px 0 var(--ink)}
-.happy h3{font-family:"Playfair Display",serif;font-size:26px;line-height:1.1}
+.happy h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:1px;line-height:1.1}
 .happy p{font-size:13px;color:#EDE9FE;margin-top:8px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .tags span{background:#fff;color:var(--ink);font-size:11px;font-weight:800;padding:6px 10px;border-radius:999px}
@@ -70,11 +70,11 @@ nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--
 .subject.purple{background:var(--lilac)}
 .subject.blue{background:var(--sky)}
 .subject small{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--purple)}
-.subject h4{font-family:"Playfair Display",serif;font-size:28px;margin-top:6px;line-height:1}
+.subject h4{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:1px;margin-top:6px;line-height:1}
 .subject p{font-size:13px;color:#555;margin-top:8px}
 .subject a{display:inline-block;margin-top:12px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:999px;font-size:12px;font-weight:800}
 .preview{margin-top:22px;background:linear-gradient(135deg,#EDE9FE,#DBEAFE);border:2px solid var(--ink);border-radius:24px;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;box-shadow:5px 5px 0 var(--purple)}
-.preview h3{font-family:"Playfair Display",serif;font-size:28px;line-height:1.1}
+.preview h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:1px;line-height:1.1}
 .preview p{font-size:13px;color:#5B4A7A}
 .preview a{background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-weight:800;font-size:13px;white-space:nowrap}
 footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
@@ -85,7 +85,7 @@ footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 }
 @media(max-width:600px){
 header{padding:12px}
-.logo{font-size:24px}
+.logo{font-size:26px}
 nav{display:none}
 .menu-btn{display:block}
 .topbar{font-size:11px}
@@ -135,7 +135,7 @@ nav{display:none}
 <h3>What Makes Me Happy?</h3>
 <p>Drawing. Music. Cameras. Laughing With Friends. Cozy Talks. Little Surprises. Helping Someone Smile. Side Quests That Turn Into Core Memories.</p>
 <div class="tags"><span>#KIND</span><span>#FUNNY</span><span>#EMPATH</span><span>#HAPPY</span><span>#YOLO</span></div>
-<p style="margin-top:14px;font-family:'Playfair Display',serif;font-size:20px;color:#fff">— My Life Is Soft, Colorful, And Full Of Love.</p>
+<p style="margin-top:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#fff">— My Life Is Soft, Colorful, And Full Of Love.</p>
 <p style="margin-top:10px">I May Be Silly Sometimes, But My Heart Is Always Sincere. I Believe Every Person Deserves Gentleness, Including You.</p>
 </div>
 </div>
