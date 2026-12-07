@@ -2,149 +2,149 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EmTech — Jham's Journal</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--purple:#8B5CF6;--lilac:#EDE9FE;--blue:#BFDBFE;--blue2:#60A5FA;--sky:#EFF6FF;--ink:#2E2440;--pink:#F9A8D4;--paper:#FFFBFE}
 html{scroll-behavior:smooth}
-body{font-family:Nunito,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+body{font-family:Inter,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:900;letter-spacing:.5px}
+.topbar{background:linear-gradient(90deg,var(--purple),var(--blue2));color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:800;letter-spacing:.5px}
 header{position:sticky;top:0;z-index:100;background:rgba(255,251,254,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:12px;box-shadow:0 2px 0 var(--lilac)}
-.logo{font-family:"Baloo 2",cursive;font-size:28px;font-weight:800;line-height:1}
+.logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:32px;line-height:1;letter-spacing:2px}
 .logo span{color:var(--purple)}
 nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-nav a{font-size:12px;font-weight:900;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
+nav a{font-size:12px;font-weight:800;padding:9px 14px;border-radius:999px;background:var(--sky);border:1.5px solid var(--blue)}
 nav a.active,nav a:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
 .menu-btn{display:none;background:var(--purple);color:#fff;border:none;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer}
 .mobile-menu{display:none;background:#fff;padding:10px 16px;border-bottom:2px solid var(--lilac)}
 .mobile-menu.open{display:block}
-.mobile-menu a{display:block;font-weight:900;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
+.mobile-menu a{display:block;font-weight:800;font-size:13px;padding:12px 6px;border-bottom:1px dashed var(--lilac)}
 .mobile-menu a:last-child{border-bottom:none}
 .mobile-menu a.active{color:var(--purple)}
 .wrap{max-width:1060px;margin:0 auto;padding:24px 16px 40px;width:100%}
 .hero{text-align:center}
-.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:900;box-shadow:3px 3px 0 var(--purple)}
-.hero h1{font-family:"Baloo 2",cursive;font-size:clamp(46px,7vw,68px);line-height:.95;margin:14px 0 8px}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:3px 3px 0 var(--purple)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(52px,7vw,72px);line-height:1.05;margin:14px 0 8px;letter-spacing:1px}
 .hero h1 span{color:var(--purple)}
 .hero p{color:#6B5B8A;font-size:15px;max-width:640px;margin:0 auto}
 .card{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:24px;box-shadow:6px 6px 0 var(--blue);margin-top:20px}
-.card h2{font-family:"Baloo 2",cursive;font-size:32px;line-height:1.05;text-align:center}
+.card h2{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:36px;letter-spacing:1px;line-height:1.05;text-align:center}
 .card h2 span{color:var(--purple)}
 .card h3{font-size:14px;margin-top:18px;color:var(--purple);display:flex;align-items:center;gap:8px}
 .card h3 i{font-style:normal;background:var(--lilac);width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
 .card p{font-size:14px;color:#555;margin-top:6px;line-height:1.7}
-.badge{display:block;width:fit-content;margin:0 auto;background:var(--lilac);border:2px solid var(--ink);padding:6px 12px;font-size:11px;font-weight:900;border-radius:999px;line-height:1.3}
+.badge{display:block;width:fit-content;margin:0 auto;background:var(--lilac);border:2px solid var(--ink);padding:6px 12px;font-size:11px;font-weight:800;border-radius:999px;line-height:1.3}
 .photos{display:grid;grid-template-columns:1fr;gap:14px;margin:16px auto 0;max-width:560px;justify-items:center}
 .photos figure{background:#FFFBFE;border:2px solid var(--ink);padding:8px;border-radius:18px;box-shadow:3px 3px 0 var(--purple);cursor:zoom-in;width:100%}
 .photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
-.photos figcaption{font-family:"Baloo 2",cursive;font-size:19px;text-align:center;margin-top:6px;color:var(--purple)}
+.photos figcaption{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:22px;letter-spacing:1px;text-align:center;margin-top:6px;color:var(--purple)}
 .btns{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
-.btns a{padding:12px 18px;border-radius:999px;font-weight:900;font-size:13px;border:2px solid var(--ink)}
+.btns a{padding:12px 18px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid var(--ink)}
 .btns a.solid{background:var(--purple);color:#fff}
 .btns a.ghost{background:#fff}
 .quote{background:linear-gradient(135deg,var(--purple),#7C3AED);color:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px;text-align:center;margin-top:20px;box-shadow:5px 5px 0 var(--pink)}
-.quote b{font-family:"Baloo 2",cursive;font-size:clamp(24px,4vw,30px);display:block;line-height:1.2}
+.quote b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(28px,4vw,34px);letter-spacing:1px;display:block;line-height:1.2}
 .quote p{font-size:12px;color:#EDE9FE;margin-top:6px}
 .lightbox{position:fixed;inset:0;background:rgba(20,12,40,.92);display:none;align-items:center;justify-content:center;z-index:999;padding:18px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:92vw;max-height:82vh;border-radius:18px;border:3px solid #fff;object-fit:contain}
-.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Baloo 2",cursive;font-size:20px}
-.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:900}
+.lightbox p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px}
+.lightbox button{position:absolute;top:16px;right:16px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;font-weight:800}
 footer{text-align:center;padding:24px 16px;font-size:12px;color:#8B7BA8}
 @media(max-width:600px){
-  header{padding:12px}
-  .logo{font-size:24px}
-  nav{display:none}
-  .menu-btn{display:block}
-  .topbar{font-size:11px}
-  .wrap{padding:16px 14px 30px}
-  .card{padding:16px;margin-top:16px}
-  .photos{max-width:100%}
-  .btns{flex-direction:column}
-  .btns a{width:100%;text-align:center}
+header{padding:12px}
+.logo{font-size:26px}
+nav{display:none}
+.menu-btn{display:block}
+.topbar{font-size:11px}
+.wrap{padding:16px 14px 30px}
+.card{padding:16px;margin-top:16px}
+.photos{max-width:100%}
+.btns{flex-direction:column}
+.btns a{width:100%;text-align:center}
 }
 </style></head><body>
 <div class="topbar">💜 EMTECH • EMPOWERMENT TECHNOLOGIES • CREATE WITH LOVE 💙</div>
-<header><div class="logo">jham <span>• my world</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html" class="active">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
+<header><div class="logo">Jham <span>• My World</span> ✨</div><nav><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html" class="active">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></nav><button class="menu-btn" onclick="document.getElementById('mMenu').classList.toggle('open')">☰</button></header>
 <div class="mobile-menu" id="mMenu"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="mil.html">MIL</a><a href="emtech.html" class="active">EMTECH</a><a href="gallery.html">GALLERY</a><a href="community.html">COMMUNITY & CONTACT</a></div>
 <div class="wrap">
 <div class="hero">
 <span class="pill">💜 SUBJECT 02 • EMTECH 💙</span>
-<h1>emtech <span>— my digital journey</span></h1>
-<p>Hi bestie! Welcome to my EmTech corner. This is where I learned how to create, communicate, and collaborate with a happy heart and a creative mind.</p>
+<h1>EmTech <span>— My Digital Journey</span></h1>
+<p>Hi Bestie! Welcome To My EmTech Corner. This Is Where I Learned How To Create, Communicate, And Collaborate With A Happy Heart And A Creative Mind.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 01 • TYPES OF SCAMS 🛡️</span>
 <h2>Types Of Scams</h2>
-<div class="photos"><figure onclick="openLightbox('et-a.jpg','Types Of Scams')"><img src="et-a.jpg" alt="Types Of Scams"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-a.jpg','Types Of Scams')"><img src="et-a.jpg" alt="Types Of Scams"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. I also learned how to stay safe, alert, and responsible online.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. I Also Learned How To Stay Safe, Alert, And Responsible Online.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by listening with patience, speaking kindly, and encouraging everyone to work together.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Listening With Patience, Speaking Kindly, And Encouraging Everyone To Work Together.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me become more creative, more confident, and more thoughtful in how I share my work.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Become More Creative, More Confident, And More Thoughtful In How I Share My Work.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 02 • ROLEPLAY (Topic: Research) 🎭</span>
 <h2>Roleplay (Topic: Research)</h2>
-<div class="photos"><figure onclick="openLightbox('et-b.jpg','Roleplay')"><img src="et-b.jpg" alt="Roleplay"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-b.jpg','Roleplay')"><img src="et-b.jpg" alt="Roleplay"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. It also helped me understand research in a more fun and meaningful way.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. It Also Helped Me Understand Research In A More Fun And Meaningful Way.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by staying positive, being open to ideas, and helping everyone feel included.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Staying Positive, Being Open To Ideas, And Helping Everyone Feel Included.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me express my creativity while learning how to tell a story with clarity and heart.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Express My Creativity While Learning How To Tell A Story With Clarity And Heart.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 03 • GROUP INVESTIGATION (Google Site) 🔍</span>
 <h2>Group Investigation (Google Site)</h2>
-<div class="photos"><figure onclick="openLightbox('et-c.jpg','Group Investigation')"><img src="et-c.jpg" alt="Group Investigation"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-c.jpg','Group Investigation')"><img src="et-c.jpg" alt="Group Investigation"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. I also learned how to organize information beautifully on a website.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. I Also Learned How To Organize Information Beautifully On A Website.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by sharing tasks clearly, checking in with kindness, and supporting each other until we finished.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Sharing Tasks Clearly, Checking In With Kindness, And Supporting Each Other Until We Finished.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me design with creativity and present our work in a clean and joyful way.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Design With Creativity And Present Our Work In A Clean And Joyful Way.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 04 • MAIL MERGING ✉️</span>
 <h2>Mail Merging</h2>
-<div class="photos"><figure onclick="openLightbox('et-d.jpg','Mail Merging')"><img src="et-d.jpg" alt="Mail Merging"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-d.jpg','Mail Merging')"><img src="et-d.jpg" alt="Mail Merging"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. I also learned how to use digital tools to send messages efficiently and professionally.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. I Also Learned How To Use Digital Tools To Send Messages Efficiently And Professionally.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by being patient, asking questions with kindness, and working together step by step.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Being Patient, Asking Questions With Kindness, And Working Together Step By Step.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me understand how small details can make our work look polished and beautiful.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Understand How Small Details Can Make Our Work Look Polished And Beautiful.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 05 • SHEET / EXCEL FORMULA 📊</span>
 <h2>Sheet / Excel Formula</h2>
-<div class="photos"><figure onclick="openLightbox('et-e.jpg','Sheet / Excel Formula')"><img src="et-e.jpg" alt="Sheet Excel Formula"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-e.jpg','Sheet / Excel Formula')"><img src="et-e.jpg" alt="Sheet Excel Formula"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. I also learned how formulas can make organizing data easier and smarter.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. I Also Learned How Formulas Can Make Organizing Data Easier And Smarter.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by staying calm, helping each other understand, and celebrating every small win together.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Staying Calm, Helping Each Other Understand, And Celebrating Every Small Win Together.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me become more organized, more creative, and more confident in using digital tools.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Become More Organized, More Creative, And More Confident In Using Digital Tools.</p>
 </div>
 <div class="card">
 <span class="badge">✨ ACTIVITY 06 • WIX WEBSITE 🌐</span>
 <h2>Wix Website</h2>
-<div class="photos"><figure onclick="openLightbox('et-f.jpg','Wix Website')"><img src="et-f.jpg" alt="Wix Website"><figcaption>tap to view full screen</figcaption></figure></div>
+<div class="photos"><figure onclick="openLightbox('et-f.jpg','Wix Website')"><img src="et-f.jpg" alt="Wix Website"><figcaption>Tap To View Full Screen</figcaption></figure></div>
 <h3><i>💡</i> What Knowledge Or Skills You Gained From The Activity?</h3>
-<p>I gained knowledge about how to communicate more with my groupmates and other people, and the way we should create our activities with care and teamwork. I also learned how to design a website that feels warm, welcoming, and easy to explore.</p>
+<p>I Gained Knowledge About How To Communicate More With My Groupmates And Other People, And The Way We Should Create Our Activities With Care And Teamwork. I Also Learned How To Design A Website That Feels Warm, Welcoming, And Easy To Explore.</p>
 <h3><i>💭</i> What Challenges You Encountered And How You Addressed Them?</h3>
-<p>The challenges were the miscommunications and the different levels of participation from other members. I addressed them by listening with empathy, sharing ideas openly, and working together with a joyful heart.</p>
+<p>The Challenges Were The Miscommunications And The Different Levels Of Participation From Other Members. I Addressed Them By Listening With Empathy, Sharing Ideas Openly, And Working Together With A Joyful Heart.</p>
 <h3><i>🎨</i> How The Activity Helped You Develop Your Digital Skills And Creativity?</h3>
-<p>I learned more about editing, the angles, and the way I should present my photos. It helped me bring my creativity to life and share our story in a beautiful and meaningful way.</p>
+<p>I Learned More About Editing, The Angles, And The Way I Should Present My Photos. It Helped Me Bring My Creativity To Life And Share Our Story In A Beautiful And Meaningful Way.</p>
 </div>
-<div class="quote"><b>“create with love, share with kindness.”</b><p>— Jham, Jham's Journal</p></div>
+<div class="quote"><b>“Create With Love, Share With Kindness.”</b><p>— Jham, Jham's Journal</p></div>
 <div class="btns"><a class="solid" href="gallery.html">NEXT: GALLERY →</a><a class="ghost" href="mil.html">← BACK TO MIL</a></div>
 </div>
-<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full screen photo"><p id="lightboxCaption"></p></div>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button onclick="closeLightbox()">✕</button><img id="lightboxImg" src="" alt="Full Screen Photo"><p id="lightboxCaption"></p></div>
 <footer>© 2026 Jham • Jham's Journal • All Rights Reserved</footer>
 <script>
 function openLightbox(src,cap){var lb=document.getElementById('lightbox');document.getElementById('lightboxImg').src=src;document.getElementById('lightboxCaption').textContent=cap;lb.classList.add('open');document.body.style.overflow='hidden';}
